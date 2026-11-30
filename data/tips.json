@@ -1,5 +1,35 @@
 [
   {
+    "slug": "5-activites-locales-inoubliables-a-faire-avec-des-enfants-de-5-a-10-an",
+    "title": "5 activités locales inoubliables à faire avec des enfants de 5 à 10 ans",
+    "tag": "Famille",
+    "tagClass": "",
+    "excerpt": "Des ateliers créatifs aux jeux de plein air, voici 5 idées d’activités locales pour émerveiller vos enfants pendant vos voyages.",
+    "readingTime": "3 min de lecture",
+    "cover": "assets/blog/tips/5-activites-locales-inoubliables-a-faire-avec-des-enfants-de-5-a-10-an/cover.webp",
+    "date": "2026-11-30"
+  },
+  {
+    "slug": "comment-creer-un-carnet-de-voyage-numerique-collaboratif-pour-un-group",
+    "title": "Comment créer un carnet de voyage numérique collaboratif pour un groupe d'amis en 6 étapes concrètes",
+    "tag": "Pratique",
+    "tagClass": "",
+    "excerpt": "Découvrez comment bâtir un carnet de voyage numérique partagé, étape par étape, pour que chaque ami contribue à l’aventure.",
+    "readingTime": "2 min de lecture",
+    "cover": "assets/blog/tips/comment-creer-un-carnet-de-voyage-numerique-collaboratif-pour-un-group/cover.webp",
+    "date": "2026-11-30"
+  },
+  {
+    "slug": "comment-preparer-un-trek-en-montagne-leger-guide-complet-en-10-etapes",
+    "title": "Comment préparer un trek en montagne léger : guide complet en 10 étapes",
+    "tag": "Astuces",
+    "tagClass": "",
+    "excerpt": "Préparez votre prochain trek en montagne avec un sac léger, des vêtements techniques et des techniques de charge efficaces.",
+    "readingTime": "3 min de lecture",
+    "cover": "assets/blog/tips/comment-preparer-un-trek-en-montagne-leger-guide-complet-en-10-etapes/cover.webp",
+    "date": "2026-11-30"
+  },
+  {
     "slug": "pourquoi-choisir-le-train-de-nuit-en-europe-5-avantages-pratiques-pour",
     "title": "Pourquoi choisir le train de nuit en Europe : 5 avantages pratiques pour voyager malin",
     "tag": "Budget",
