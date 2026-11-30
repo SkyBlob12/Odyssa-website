@@ -257,19 +257,19 @@
       "title": "Le guide complet pour préparer un trek en montagne sans équipement lourd",
       "tag": "Astuces",
       "angle": "Conseils détaillés sur la sélection de matériel léger, les vêtements techniques et les techniques de charge.",
-      "used": false
+      "used": true
     },
     {
       "title": "Comment créer un carnet de voyage numérique collaboratif pour un groupe d'amis",
       "tag": "Pratique",
       "angle": "Étapes pour structurer, partager et enrichir un journal de voyage en ligne via Odyssa.",
-      "used": false
+      "used": true
     },
     {
       "title": "5 idées d'activités locales à faire avec des enfants de 5 à 10 ans",
       "tag": "Famille",
       "angle": "Propositions d'ateliers, musées interactifs et jeux de plein air adaptés aux familles.",
-      "used": false
+      "used": true
     },
     {
       "title": "Comment gérer son budget alimentation à l'étranger : astuces et calculs précis",
@@ -299,6 +299,66 @@
       "title": "Comment réduire les déchets plastiques pendant un road‑trip en van",
       "tag": "Éco‑voyage",
       "angle": "Solutions concrètes pour le ravitaillement, le nettoyage et le recyclage en déplacement.",
+      "used": false
+    },
+    {
+      "title": "Comment profiter d'un city‑trip à vélo : itinéraires et astuces pratiques",
+      "tag": "Astuces",
+      "angle": "Guide détaillé des meilleures villes européennes pour découvrir les sites majeurs à vélo, avec conseils de sécurité et d'équipement.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi choisir les hébergements chez l'habitant pour un séjour authentique",
+      "tag": "Inspiration",
+      "angle": "Analyse des bénéfices culturels et économiques de loger chez l'habitant, avec exemples concrets en France, Italie et Maroc.",
+      "used": false
+    },
+    {
+      "title": "Comment préparer un trek de plusieurs jours en montagne : checklist essentielle",
+      "tag": "Pratique",
+      "angle": "Liste précise du matériel, de la nutrition et de la planification d'itinéraires pour un trek de 3 à 7 jours en Alps ou Pyrénées.",
+      "used": false
+    },
+    {
+      "title": "Le guide complet pour voyager en train à grande vitesse en Europe sans stress",
+      "tag": "Organisation",
+      "angle": "Étapes pour réserver, choisir les classes, gérer les bagages et optimiser les correspondances sur les réseaux TGV, Eurostar et AVE.",
+      "used": false
+    },
+    {
+      "title": "Comment réduire son empreinte carbone lors d'un road‑trip : 7 gestes concrets",
+      "tag": "Éco‑voyage",
+      "angle": "Stratégies détaillées pour limiter les émissions, du choix du véhicule à la compensation des trajets longue distance.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi inclure une journée de marché local dans chaque étape de votre voyage",
+      "tag": "Gastronomie",
+      "angle": "Avantages culturels et économiques de visiter les marchés, avec exemples de marchés à ne pas manquer à Barcelone, Marrakech et Budapest.",
+      "used": false
+    },
+    {
+      "title": "Comment gérer les imprévus de dernière minute avec Odyssa : cas pratiques",
+      "tag": "Organisation",
+      "angle": "Scénarios réels (annulation d'hébergement, retard de vol) et démonstration de l’utilisation d’Odyssa pour réorganiser instantanément le séjour.",
+      "used": false
+    },
+    {
+      "title": "Le guide du voyageur solo femme : sécurité, hébergements et réseaux locaux",
+      "tag": "Bien‑être",
+      "angle": "Conseils spécifiques pour les femmes voyageant seules, incluant recommandations d’applications locales, quartiers sécurisés et astuces d’autodéfense.",
+      "used": false
+    },
+    {
+      "title": "Comment planifier une escapade bien‑être de 4 jours : yoga, spa et nature",
+      "tag": "Bien‑être",
+      "angle": "Itinéraires thématiques combinant séances de yoga, visites de spas et randonnées douces dans des destinations comme la Toscane, les Açores ou la Côte d'Azur.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi intégrer des visites de sites UNESCO dans chaque circuit culturel",
+      "tag": "Inspiration",
+      "angle": "Valeur ajoutée des sites classés UNESCO, méthodes pour les inclure sans surcharger l’itinéraire et exemples de circuits en Asie et Amérique du Sud.",
       "used": false
     }
   ]
