@@ -257,19 +257,19 @@
       "title": "Le guide complet pour préparer un trek en montagne sans équipement lourd",
       "tag": "Astuces",
       "angle": "Conseils détaillés sur la sélection de matériel léger, les vêtements techniques et les techniques de charge.",
-      "used": false
+      "used": true
     },
     {
       "title": "Comment créer un carnet de voyage numérique collaboratif pour un groupe d'amis",
       "tag": "Pratique",
       "angle": "Étapes pour structurer, partager et enrichir un journal de voyage en ligne via Odyssa.",
-      "used": false
+      "used": true
     },
     {
       "title": "5 idées d'activités locales à faire avec des enfants de 5 à 10 ans",
       "tag": "Famille",
       "angle": "Propositions d'ateliers, musées interactifs et jeux de plein air adaptés aux familles.",
-      "used": false
+      "used": true
     },
     {
       "title": "Comment gérer son budget alimentation à l'étranger : astuces et calculs précis",
@@ -299,6 +299,66 @@
       "title": "Comment réduire les déchets plastiques pendant un road‑trip en van",
       "tag": "Éco‑voyage",
       "angle": "Solutions concrètes pour le ravitaillement, le nettoyage et le recyclage en déplacement.",
+      "used": false
+    },
+    {
+      "title": "Comment préparer un sac à dos de trek de 2 weeks : checklist détaillée",
+      "tag": "Astuces",
+      "angle": "Une liste précise des équipements, poids optimal et astuces d’emballage pour un trek de deux semaines.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi choisir le ferry pour les îles grecques : 4 bénéfices pratiques",
+      "tag": "Pratique",
+      "angle": "Analyse des économies, flexibilité, vues panoramiques et accès aux petites îles via les ferries.",
+      "used": false
+    },
+    {
+      "title": "Comment économiser 200 € sur un vol long-courrier grâce aux alertes tarifaires Odyssa",
+      "tag": "Budget",
+      "angle": "Méthodologie pas à pas pour configurer les alertes Odyssa et profiter des baisses de prix.",
+      "used": false
+    },
+    {
+      "title": "Le guide complet pour voyager en train de jour en Europe : itinéraires et réservations",
+      "tag": "Organisation",
+      "angle": "Itinéraires recommandés, astuces de réservation et comment Odyssa simplifie la planification.",
+      "used": false
+    },
+    {
+      "title": "Comment organiser un séjour multi‑générations : activités et logistique",
+      "tag": "Famille",
+      "angle": "Conseils pour concilier besoins des grands‑parents, parents et enfants lors d’un même voyage.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi choisir l’hébergement chez l’habitant : immersion et économies",
+      "tag": "Éco-voyage",
+      "angle": "Étude des bénéfices culturels, tarifaires et environnementaux de l’hébergement chez l’habitant.",
+      "used": false
+    },
+    {
+      "title": "Comment planifier un voyage photo de 10 jours en Islande : spots et timing",
+      "tag": "Inspiration",
+      "angle": "Sélection des lieux emblématiques, meilleures saisons et organisation du planning avec Odyssa.",
+      "used": false
+    },
+    {
+      "title": "Le guide pratique pour voyager avec des médicaments prescrits à l’étranger",
+      "tag": "Bien-être",
+      "angle": "Réglementations, stockage, traduction de prescriptions et suivi via Odyssa.",
+      "used": false
+    },
+    {
+      "title": "Comment profiter d’un city‑trip de 48 h à Lisbonne sans perdre de temps",
+      "tag": "Organisation",
+      "angle": "Itinéraire minute par minute, transports locaux et astuces pour maximiser chaque heure.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi intégrer des micro‑aventures quotidiennes dans un séjour urbain",
+      "tag": "Inspiration",
+      "angle": "Définition des micro‑aventures, exemples concrets et comment Odyssa les insère dans un itinéraire urbain.",
       "used": false
     }
   ]
