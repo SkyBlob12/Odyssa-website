@@ -257,19 +257,19 @@
       "title": "Le guide complet pour préparer un trek en montagne sans équipement lourd",
       "tag": "Astuces",
       "angle": "Conseils détaillés sur la sélection de matériel léger, les vêtements techniques et les techniques de charge.",
-      "used": false
+      "used": true
     },
     {
       "title": "Comment créer un carnet de voyage numérique collaboratif pour un groupe d'amis",
       "tag": "Pratique",
       "angle": "Étapes pour structurer, partager et enrichir un journal de voyage en ligne via Odyssa.",
-      "used": false
+      "used": true
     },
     {
       "title": "5 idées d'activités locales à faire avec des enfants de 5 à 10 ans",
       "tag": "Famille",
       "angle": "Propositions d'ateliers, musées interactifs et jeux de plein air adaptés aux familles.",
-      "used": false
+      "used": true
     },
     {
       "title": "Comment gérer son budget alimentation à l'étranger : astuces et calculs précis",
@@ -299,6 +299,66 @@
       "title": "Comment réduire les déchets plastiques pendant un road‑trip en van",
       "tag": "Éco‑voyage",
       "angle": "Solutions concrètes pour le ravitaillement, le nettoyage et le recyclage en déplacement.",
+      "used": false
+    },
+    {
+      "title": "Comment choisir le meilleur siège d'avion pour un confort optimal",
+      "tag": "Pratique",
+      "angle": "Analyse des critères de sélection de siège selon la compagnie, la durée du vol et les besoins du voyageur.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi privilégier les marchés locaux pour ses repas en voyage",
+      "tag": "Gastronomie",
+      "angle": "Guide détaillé des avantages des marchés locaux, avec exemples de marchés à Bangkok, Marrakech et Oaxaca.",
+      "used": false
+    },
+    {
+      "title": "Les 7 astuces pour voyager éco-responsable en van aménagé",
+      "tag": "Éco-voyage",
+      "angle": "Conseils concrets pour réduire son empreinte carbone en van, de la consommation de carburant à la gestion des déchets.",
+      "used": false
+    },
+    {
+      "title": "Comment préparer son sac à dos pour un trek de 5 jours en haute montagne",
+      "tag": "Astuces",
+      "angle": "Checklist précise des équipements, poids maximal et astuces d'emballage pour les sentiers alpins.",
+      "used": false
+    },
+    {
+      "title": "Le guide complet pour obtenir un visa Schengen en moins de 2 semaines",
+      "tag": "Pratique",
+      "angle": "Étapes détaillées, documents requis et conseils pour accélérer la procédure de visa Schengen.",
+      "used": false
+    },
+    {
+      "title": "Comment organiser un séjour linguistique immersif en Europe avec Odyssa",
+      "tag": "Organisation",
+      "angle": "Planification d'un programme d'apprentissage, choix des villes et intégration des cours dans l'itinéraire.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi les festivals culturels sont incontournables pour un voyage enrichissant",
+      "tag": "Inspiration",
+      "angle": "Analyse de l'impact des festivals, avec focus sur le Carnaval de Venise, le Songkran en Thaïlande et le Festival de Glastonbury.",
+      "used": false
+    },
+    {
+      "title": "Les 5 meilleures destinations pour observer les aurores boréales en 2024",
+      "tag": "Inspiration",
+      "angle": "Présentation des sites, conditions climatiques et périodes idéales pour voir les aurores, de Tromsø à Rovaniemi.",
+      "used": false
+    },
+    {
+      "title": "Comment gérer son argent liquide à l'étranger sans frais excessifs",
+      "tag": "Budget",
+      "angle": "Stratégies pour minimiser les commissions bancaires, utilisation des distributeurs et sécurisation des fonds.",
+      "used": false
+    },
+    {
+      "title": "Le guide pratique pour voyager avec un bébé de 0 à 12 mois",
+      "tag": "Famille",
+      "angle": "Conseils détaillés sur le matériel, les soins et l'organisation du transport pour les tout‑petits en voyage.",
       "used": false
     }
   ]
