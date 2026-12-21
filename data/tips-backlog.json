@@ -257,19 +257,19 @@
       "title": "Le guide complet pour préparer un trek en montagne sans équipement lourd",
       "tag": "Astuces",
       "angle": "Conseils détaillés sur la sélection de matériel léger, les vêtements techniques et les techniques de charge.",
-      "used": false
+      "used": true
     },
     {
       "title": "Comment créer un carnet de voyage numérique collaboratif pour un groupe d'amis",
       "tag": "Pratique",
       "angle": "Étapes pour structurer, partager et enrichir un journal de voyage en ligne via Odyssa.",
-      "used": false
+      "used": true
     },
     {
       "title": "5 idées d'activités locales à faire avec des enfants de 5 à 10 ans",
       "tag": "Famille",
       "angle": "Propositions d'ateliers, musées interactifs et jeux de plein air adaptés aux familles.",
-      "used": false
+      "used": true
     },
     {
       "title": "Comment gérer son budget alimentation à l'étranger : astuces et calculs précis",
@@ -299,6 +299,66 @@
       "title": "Comment réduire les déchets plastiques pendant un road‑trip en van",
       "tag": "Éco‑voyage",
       "angle": "Solutions concrètes pour le ravitaillement, le nettoyage et le recyclage en déplacement.",
+      "used": false
+    },
+    {
+      "title": "Comment préparer un sac à dos pour un trek de 7 jours en montagne",
+      "tag": "Astuces",
+      "angle": "Sélection des équipements, poids optimal et organisation du sac pour un trek de semaine en alpinisme.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi choisir les hébergements chez l'habitant en Asie du Sud‑Est",
+      "tag": "Inspiration",
+      "angle": "Analyse des bénéfices culturels, économiques et sécuritaires des séjours chez l'habitant, avec exemples concrets.",
+      "used": false
+    },
+    {
+      "title": "Le guide complet pour obtenir un visa Schengen en moins de 30 jours",
+      "tag": "Pratique",
+      "angle": "Étapes détaillées, documents requis, astuces pour accélérer la procédure et éviter les refus.",
+      "used": false
+    },
+    {
+      "title": "Comment réduire son empreinte carbone lors d'un road‑trip en Europe",
+      "tag": "Éco‑voyage",
+      "angle": "Itinéraires optimisés, véhicules éco‑efficaces, carburants alternatifs et gestes quotidiens pour voyager vert.",
+      "used": false
+    },
+    {
+      "title": "5 destinations méconnues pour un séjour en famille hors saison",
+      "tag": "Famille",
+      "angle": "Présente des lieux peu fréquentés, activités adaptées aux enfants et avantages tarifaires en basse saison.",
+      "used": false
+    },
+    {
+      "title": "Comment gérer les imprévus de santé en voyage solo : plan d’action pratique",
+      "tag": "Bien‑être",
+      "angle": "Checklist médicale, assurances, contacts d’urgence et stratégies pour réagir rapidement en solo.",
+      "used": false
+    },
+    {
+      "title": "Le guide ultime pour profiter des festivals culturels d’Europe en été",
+      "tag": "Inspiration",
+      "angle": "Calendrier des festivals, astuces de réservation, logistique et conseils pour profiter pleinement des événements.",
+      "used": false
+    },
+    {
+      "title": "Comment choisir le meilleur forfait data mobile pour un séjour de 2 semaines en Amérique du Sud",
+      "tag": "Pratique",
+      "angle": "Comparaison des opérateurs, couverture, coûts et réglages du smartphone pour rester connecté.",
+      "used": false
+    },
+    {
+      "title": "5 astuces pour voyager léger avec un bébé sans sacrifier le confort",
+      "tag": "Famille",
+      "angle": "Équipement minimaliste, solutions de rangement et conseils de transport pour les parents en déplacement.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi intégrer des visites de marchés locaux dans son itinéraire gastronomique",
+      "tag": "Gastronomie",
+      "angle": "Valeur culturelle, découverte de produits frais, économies et expériences culinaires authentiques à travers le monde.",
       "used": false
     }
   ]

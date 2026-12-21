@@ -1,5 +1,35 @@
 [
   {
+    "slug": "5-activites-locales-inoubliables-avec-enfants-de-5-a-10-ans",
+    "title": "5 activités locales inoubliables avec enfants de 5 à 10 ans",
+    "tag": "Famille",
+    "tagClass": "",
+    "excerpt": "Des ateliers créatifs aux jeux de plein air, nos 5 idées d’activités locales enchantent les enfants de 5 à 10 ans.",
+    "readingTime": "2 min de lecture",
+    "cover": "assets/blog/tips/5-activites-locales-inoubliables-avec-enfants-de-5-a-10-ans/cover.webp",
+    "date": "2026-12-21"
+  },
+  {
+    "slug": "creer-un-carnet-de-voyage-numerique-collaboratif-en-5-etapes",
+    "title": "Créer un carnet de voyage numérique collaboratif en 5 étapes",
+    "tag": "Pratique",
+    "tagClass": "",
+    "excerpt": "Guide pratique pour bâtir un carnet de voyage partagé, de la planification à la post‑voyage, grâce à Odyssa.",
+    "readingTime": "2 min de lecture",
+    "cover": "assets/blog/tips/creer-un-carnet-de-voyage-numerique-collaboratif-en-5-etapes/cover.webp",
+    "date": "2026-12-21"
+  },
+  {
+    "slug": "comment-preparer-un-trek-en-montagne-sans-equipement-lourd-7-astuces-e",
+    "title": "Comment préparer un trek en montagne sans équipement lourd : 7 astuces essentielles",
+    "tag": "Astuces",
+    "tagClass": "",
+    "excerpt": "Allégez votre sac à dos et partez serein : guide complet pour préparer un trek en montagne sans matériel lourd.",
+    "readingTime": "3 min de lecture",
+    "cover": "assets/blog/tips/comment-preparer-un-trek-en-montagne-sans-equipement-lourd-7-astuces-e/cover.webp",
+    "date": "2026-12-21"
+  },
+  {
     "slug": "pourquoi-choisir-le-train-de-nuit-en-europe-5-avantages-pratiques-pour",
     "title": "Pourquoi choisir le train de nuit en Europe : 5 avantages pratiques pour voyager malin",
     "tag": "Budget",
