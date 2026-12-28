@@ -257,19 +257,19 @@
       "title": "Le guide complet pour préparer un trek en montagne sans équipement lourd",
       "tag": "Astuces",
       "angle": "Conseils détaillés sur la sélection de matériel léger, les vêtements techniques et les techniques de charge.",
-      "used": false
+      "used": true
     },
     {
       "title": "Comment créer un carnet de voyage numérique collaboratif pour un groupe d'amis",
       "tag": "Pratique",
       "angle": "Étapes pour structurer, partager et enrichir un journal de voyage en ligne via Odyssa.",
-      "used": false
+      "used": true
     },
     {
       "title": "5 idées d'activités locales à faire avec des enfants de 5 à 10 ans",
       "tag": "Famille",
       "angle": "Propositions d'ateliers, musées interactifs et jeux de plein air adaptés aux familles.",
-      "used": false
+      "used": true
     },
     {
       "title": "Comment gérer son budget alimentation à l'étranger : astuces et calculs précis",
@@ -299,6 +299,66 @@
       "title": "Comment réduire les déchets plastiques pendant un road‑trip en van",
       "tag": "Éco‑voyage",
       "angle": "Solutions concrètes pour le ravitaillement, le nettoyage et le recyclage en déplacement.",
+      "used": false
+    },
+    {
+      "title": "Comment profiter d'une escale de 12 h à Istanbul sans stress",
+      "tag": "Organisation",
+      "angle": "Des étapes concrètes pour transformer une longue escale en visite éclair des monuments majeurs et des délices culinaires.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi choisir un hébergement chez l'habitant en Asie du Sud‑Est",
+      "tag": "Gastronomie",
+      "angle": "Analyse des bénéfices culturels et culinaires d'un séjour chez l'habitant, avec des exemples précis de plateformes locales.",
+      "used": false
+    },
+    {
+      "title": "10 astuces pour réduire son empreinte carbone lors d'un road‑trip européen",
+      "tag": "Éco‑voyage",
+      "angle": "Conseils chiffrés pour optimiser la consommation de carburant, choisir des itinéraires verts et compenser les émissions.",
+      "used": false
+    },
+    {
+      "title": "Comment gérer le décalage horaire en 48 h après un vol long courrier",
+      "tag": "Bien‑être",
+      "angle": "Méthodes basées sur la lumière, l'hydratation et l'alimentation pour réinitialiser rapidement son horloge interne.",
+      "used": false
+    },
+    {
+      "title": "Le guide complet pour préparer un trek au parc national de Torres del Paine",
+      "tag": "Inspiration",
+      "angle": "Itinéraire jour‑par‑jour, équipements essentiels, météo locale et démarches administratives détaillées.",
+      "used": false
+    },
+    {
+      "title": "Comment organiser un voyage en groupe de 6 personnes avec Odyssa en 4 étapes",
+      "tag": "Organisation",
+      "angle": "Utilisation pratique d'Odyssa pour synchroniser réservations, activités et budget partagé entre plusieurs voyageurs.",
+      "used": false
+    },
+    {
+      "title": "Pourquoi inclure une nuit en bivouac dans votre itinéraire de randonnée alpine",
+      "tag": "Astuces",
+      "angle": "Avantages de la nuit sous les étoiles : économies, immersion locale et conseils de sécurité spécifiques aux Alpes.",
+      "used": false
+    },
+    {
+      "title": "Comment planifier un séjour linguistique à Lisbonne en 2 semaines",
+      "tag": "Inspiration",
+      "angle": "Programme détaillé combinant cours de portugais, immersion culturelle et activités gratuites pour profiter au maximum du temps.",
+      "used": false
+    },
+    {
+      "title": "10 idées de micro‑aventures à faire autour de Paris en un week‑end",
+      "tag": "Inspiration",
+      "angle": "Propositions d'excursions de 2 à 4 h de trajet, avec chiffres sur coûts, accès en transport public et points d'intérêt méconnus.",
+      "used": false
+    },
+    {
+      "title": "Comment préparer un budget voyage pour un tour du monde de 12 mois en 5 étapes",
+      "tag": "Budget",
+      "angle": "Méthodologie chiffrée pour estimer dépenses, établir un fonds d'urgence et ajuster le budget au fil des continents.",
       "used": false
     }
   ]
